@@ -1,0 +1,98 @@
+body {
+    background-color: lightblue;
+    position: relative;
+}
+#starwarslogo {
+    display: block;
+    margin: 0 auto;
+    max-width: 40%;
+    height: auto;
+}
+
+#maytheforce {
+    display: block;
+    margin: 0 auto;
+    max-width: 20%;
+    height: auto;
+}
+
+.photo-frame {
+    background-color: black;
+    padding: 16px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.logo-frame {
+    margin-top: 80px;
+}
+
+.text   {
+    text-align: center;
+    max-width: 70%;
+    margin: auto;
+    font-family: 'Orbitron';
+    font-size: 26px;
+
+}
+
+#rankingsheader {
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+.movierankings  {
+    width: fit-content;
+    max-width: 90%;
+    margin: 0 auto;
+    text-align: left;
+    font-size: 25px;
+    font-family: 'Orbitron';
+    font-weight: lighter;
+}
+
+.link.photo-frame {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.link.photo-frame.top-links {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: fit-content;
+    justify-content: flex-start;
+    gap: 16px;
+}
+
+.link a,
+.link a:visited {
+    color: #ffe81f;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.tableau-section {
+    width: min(100% - 2rem, 1200px);
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.tableau-section h2 {
+    margin-bottom: 1rem;
+}
+
+.tableau-iframe {
+    display: block;
+    width: 100%;
+    height: 2077px;
+    border: 0;
+}
