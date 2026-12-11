@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Page</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <style>
+        .video {
+            width: min(100%, 800px);
+            aspect-ratio: 16 / 9;
+            margin: 1.5rem auto;
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body id="topofpage">
+
+<div class="link photo-frame top-links">
+    <a href="index.html">PROFESSIONAL RESUME</a>
+    <a href="fromscratch.html">SCRATCH PAGE</a>
+    <a href="webapp.html">GAME</a>
+</div>
+
+<div class="photo-frame logo-frame">
+    <img id="starwarslogo" src="assets/img/starwarslogo.webp" alt="Star Wars logo">
+</div>
+
+<br>
+<br>
+<br>
+
+<p class="text">On this page I have ranked all of the current Star Wars movies grouped by trilogy, including each film that is part of that trilogy. I also have an embedded YouTube video of one of my favorite movie scenes and some Star Wars images that decorate the page. There is also a random and unrelated Tableau about the amount of snow Christmas day usually has in Chicago over the last century, because why not.</p>
+
+<br>
+<br>
+<br>
+
+<div id="rankingsheader">
+    <a>Movie Trilogy Rankings</a>
+</div>
+
+
+<div class="movierankings">
+<ol>
+  <li>Prequel Trilogy:
+    <ul>
+      <li>Episode I: The Phantom Menace</li>
+      <li>Episode II: Attack of the Clones</li>
+      <li>Episode III: Revenge of the Sith</li>
+    </ul>
+  </li>
+  <li>Original Trilogy:
+    <ul>
+        <li>Episode IV: A New Hope</li>
+        <li>Episode V: The Empire Strikes Back</li>
+        <li>Episode VI: Return of the Jedi</li>
+    </ul>
+    </li>
+  <li>Other Films:
+    <ul>
+        <li>Solo: A Star Wars Story</li>
+        <li>Rogue One: A Star Wars Story</li>
+        <li>The Mandalorian and Grogu</li>
+    </ul>
+    </li>
+  <li>Sequal Trilogy:
+    <ul>
+        <li>Episode VII: The Force Awakens</li>
+        <li>Episode VIII: The Last Jedi</li>
+        <li>Episode IX: The Rise of Skywalker</li>
+    </ul>
+    </li>
+</ol>
+</div>
+
+<br>
+
+    <main>
+        <!-- Add a heading, text, or other content here. -->
+
+        <section aria-label="YouTube video">
+            <div class="video">
+                <!-- Use YouTube's /embed/ URL with the video ID after /embed/. -->
+                <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/qo__6MZIg6U?si=CbS1oYuO8lD3Fhh4"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Add more page content here. -->
+
+        <section class="tableau-section" aria-labelledby="tableau-heading">
+            <h2 id="tableau-heading">I'm Dreaming of a Snowy Christmas</h2>
+            <iframe
+                class="tableau-iframe"
+                src="https://public.tableau.com/views/ImDreamingofaSnowyChristmas/DreamingofaSnowyChristmas?:showVizHome=no&amp;:embed=true"
+                title="Interactive Tableau visualization: I'm Dreaming of a Snowy Christmas"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+    </main>
+
+<div class="photo-frame">
+    <img id="maytheforce" src="assets/img/maytheforcebewithyou.webp" alt="May the force be with you">
+</div>
+
+<div class="link photo-frame">
+    <a href="#topofpage">JUMP TO TOP OF PAGE</a>
+</div>
+
+</body>
+</html>
